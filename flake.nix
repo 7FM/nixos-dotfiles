@@ -97,7 +97,9 @@
                       tmdbot = tmdbot.packages."${system}".default;
 
                       # waybar: enable experimental features
-                      waybar = prev.waybar.overrideAttrs (oldAttrs: {
+                      # The override forces a local build, and the SleeperThread stress test
+                      # (5s alarm) times out when the machine is busy building other things.
+                      waybar = (prev.waybar.override { runTests = false; }).overrideAttrs (oldAttrs: {
                         mesonFlags = oldAttrs.mesonFlags ++ [ "-Dexperimental=true" ];
                       });
 
