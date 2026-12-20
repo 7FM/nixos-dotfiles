@@ -2,8 +2,8 @@
   {
     name = "hexeditor";
     publisher = "ms-vscode";
-    version = "1.11.1";
-    sha256 = "1dm3l23pwxr2bslwy6aik6lxfz101zna95vcrh2g7dglklx5h7j4";
+    version = "1.12.0";
+    sha256 = "0m4ais1wgns5af99iyk1fkb4k475nsr8y0k74k66fscgv44654mc";
   }
   {
     name = "notepadplusplus-keybindings";
@@ -26,14 +26,14 @@
   {
     name = "code-spell-checker";
     publisher = "streetsidesoftware";
-    version = "4.10.0";
-    sha256 = "0f2n8xb0vd5sxy00vkp3x8nsppxdpmxp53qmhakqg267qhw7ln0b";
+    version = "4.11.2";
+    sha256 = "1nkfz14rn35g7mpd90qsx9jw22i6dwn3gvc8swr3cfqx3q42hwjm";
   }
   {
     name = "code-spell-checker-german";
     publisher = "streetsidesoftware";
-    version = "3.0.2";
-    sha256 = "0wwkiv8166qzc9icn6nbqrsrs6lfss2mz8z3yz20ra0s1kjd4r51";
+    version = "3.0.4";
+    sha256 = "0l8kfyxjwgydgd5mjg0bvz0ry5g0y58mhxg46pww87pak1x4ifqm";
   }
   {
     name = "vscode-mlir";
